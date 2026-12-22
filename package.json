@@ -1,0 +1,1 @@
+{"devDependencies":{"honkit":"^6.2.2"},"name":"my-gitbook","private":true,"scripts":{"build":"honkit build . _book","serve":"honkit serve . _book"},"version":"1.0.0"}
